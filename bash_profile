@@ -76,8 +76,10 @@ export PATH="/usr/local/bin:$PATH"
 
 eval "$(/opt/homebrew/bin/brew shellenv)"
 
+printf "\nMaybe a venv?"
+
 # EarthScope Greengrass tools
-export PATH="/Users/scott.bargabus/.es-greengrass/venv/bin:${PATH}"
+#export PATH="/Users/scott.bargabus/.es-greengrass/venv/bin:${PATH}"
 
 # EarthScope Greengrass environment variables
-source "/Users/scott.bargabus/.es-greengrass/.env"
+#source "/Users/scott.bargabus/.es-greengrass/.env"

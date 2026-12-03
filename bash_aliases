@@ -21,4 +21,6 @@ alias gitnp='git --no-pager'
 alias show_bash_functions='declare -F'
 
 alias prettypath='tr ":" "\n" <<< $PATH'
-alias tds='date +"%Y-%m-%d " | pbcopy'
+alias datestamp='date +"%Y-%m-%d" | pbcopy'
+
+alias es-qacert='curl -Iv https://gsn-qc.gsnii.net/ 2>&1 | grep "expire date"'

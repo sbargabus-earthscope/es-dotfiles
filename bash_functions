@@ -1,3 +1,10 @@
+ssh() {
+    command ssh "$@"
+    local rc=$?
+    printf '\033]0;bash — %s\007' "$(hostname -s)"
+    return $rc
+}
+
 listpath() {
 	echo "${PATH//:/$'\n'}"
 }
