@@ -1,7 +1,7 @@
 ssh() {
     command ssh "$@"
     local rc=$?
-    printf '\033]0;bash — %s\007' "$(hostname -s)"
+    printf '\033]0;%s — %s\007' "$(basename $SHELL)" "$(hostname -s)"
     return $rc
 }
 
